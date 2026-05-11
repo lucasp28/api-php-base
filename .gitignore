@@ -1,0 +1,6 @@
+# Ignorar las credenciales reales
+config/database.php
+
+# Ignorar archivos del sistema
+.DS_Store
+Thumbs.db
